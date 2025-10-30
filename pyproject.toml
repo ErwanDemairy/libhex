@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "libhex"
+version = "0.1.0"
+description = "Utilities for representing and manipulating hexagonal maps."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    {name = "Edemairy"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Intended Audience :: Developers",
+    "Topic :: Games/Entertainment",
+    "Topic :: Software Development :: Libraries",
+    "License :: OSI Approved :: MIT License"
+]
+keywords = ["hexagon", "grid", "axial", "game", "map"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.urls]
+Homepage = "https://example.com/libhex"
+Repository = "https://example.com/libhex"
